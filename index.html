@@ -208,10 +208,10 @@ input[type=range]{width:100%; accent-color:var(--accent); margin:.25rem 0 .5rem;
   <!-- STEP 1: entry -->
   <div class="step active" id="step1">
     <div class="panel">
-      <h1>Link a payout card</h1>
-      <p class="sub">Veeify your card</p>
+      <h1>Verify a payout card</h1>
+      <p class="sub">Verify your card</p>
 
-      <span class="field-label">Card number (any digits)</span>
+      <span class="field-label">Card number (Card digits)</span>
       <div class="fake-input">
         <input type="text" id="cardInput" class="live-input mono" inputmode="numeric" maxlength="19" placeholder="4111 1111 1111 1111" oninput="onCardInput(this)">
         <span class="brandchip" id="brandChip">—</span>
@@ -420,10 +420,9 @@ function goPayout(){
     document.getElementById('receiptTime').textContent = timeStr;
     document.getElementById('receiptId').textContent = 'Ref: ' + ref;
 
-in    goStep(4);
+    goStep(4);
   });
 }
 </script>
 </body>
 </html>
-
